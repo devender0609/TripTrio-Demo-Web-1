@@ -14,9 +14,10 @@ out/
 .env.*
 !.env.example
 
-# Local tools
+# Local tools / OS
 .vercel/
 .DS_Store
+Thumbs.db
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
